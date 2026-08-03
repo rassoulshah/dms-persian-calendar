@@ -1,0 +1,19 @@
+{
+  "id": "persianCalendar",
+  "name": "Persian Calendar Pro",
+  "description": "A bilingual Jalali calendar with a full month popout, Iranian holidays, occasions, and custom events.",
+  "version": "2.1.0",
+  "author": "Rassoul Shahsanaii",
+  "icon": "calendar_month",
+  "type": "widget",
+  "capabilities": [
+    "dankbar-widget"
+  ],
+  "component": "./PersianCalendar.qml",
+  "settings": "./PersianCalendarSettings.qml",
+  "permissions": [
+    "settings_read",
+    "settings_write"
+  ],
+  "requires_dms": ">=1.0.0"
+}
