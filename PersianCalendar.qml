@@ -418,6 +418,7 @@ PluginComponent {
                 events: dateEvents,
                 holiday: hasEventType(dateEvents, "holiday"),
                 important: hasEventType(dateEvents, "important"),
+import qs.DCommon.Widgets
                 custom: hasEventType(dateEvents, "custom"),
                 today: cellYear === root.todayYear
                        && cellMonth === root.todayMonth
@@ -583,7 +584,7 @@ PluginComponent {
         Row {
             spacing: root.showIcon ? Theme.spacingS : 0
 
-            DankIcon {
+            DIcon {
                 visible: root.showIcon
                 name: "calendar_month"
                 size: root.iconSize
@@ -623,7 +624,7 @@ PluginComponent {
         Column {
             spacing: root.showIcon ? Theme.spacingXS : 0
 
-            DankIcon {
+            DIcon {
                 visible: root.showIcon
                 name: "calendar_month"
                 size: root.iconSize
@@ -716,7 +717,7 @@ PluginComponent {
                                    ? Theme.surfaceContainerHighest
                                    : Theme.surfaceContainerHigh
 
-                            DankIcon {
+                            DIcon {
                                 anchors.centerIn: parent
                                 name: "chevron_left"
                                 size: 22
@@ -770,7 +771,7 @@ PluginComponent {
                                    ? Theme.surfaceContainerHighest
                                    : Theme.surfaceContainerHigh
 
-                            DankIcon {
+                            DIcon {
                                 anchors.centerIn: parent
                                 name: "chevron_right"
                                 size: 22

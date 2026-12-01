@@ -15,5 +15,5 @@
     "settings_read",
     "settings_write"
   ],
-  "requires_dms": ">=1.0.0"
+  "requires_dms": ">=2.0.0"
 }
